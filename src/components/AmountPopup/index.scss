@@ -1,0 +1,101 @@
+.amount_popup {
+    .blk {
+        position: fixed;
+        background: #000;
+        opacity: 0.5;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 1;
+    }
+
+    .amount_popup_content {
+        position: fixed;
+        width: 290px;
+        height: 263px;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: url('../../assets/images/amount_popup_bg.png') no-repeat;
+        background-size: 100% auto;
+        box-sizing: border-box;
+        z-index: 2;
+        padding: 24px;
+
+        .close_icon {
+            position: absolute;
+            top: -64px;
+            right: 0px;
+            z-index: 3;
+
+            .img {
+                width: 25px;
+                height: 25px;
+            }
+        }
+
+
+        .h2 {
+            font-size: 22px;
+            font-family: PingFang-SC-Bold, PingFang-SC;
+            font-weight: bold;
+            color: #363636;
+            line-height: 30px;
+        }
+
+        .h3 {
+            font-size: 14px;
+            font-family: PingFangSC-Regular, PingFang SC;
+            font-weight: 400;
+            color: #757575;
+            line-height: 22px;
+            margin-top: 5px;
+        }
+
+        .btn_group {
+            text-align: center;
+            margin-top: 42px;
+
+            .btn {
+                width: 241px;
+                height: 50px;
+                background: #FF9700;
+                border-radius: 25px;
+
+                font-size: 16px;
+                font-family: PingFang-SC-Bold, PingFang-SC;
+                font-weight: bold;
+                color: #FFFFFF;
+                line-height: 22px;
+            }
+        }
+
+        .protocol {
+            margin-top: 15px;
+            display: flex;
+
+            .van-checkbox {
+                flex-shrink: 0;
+                align-items: flex-start;
+                margin-right: 5px;
+
+                ::v-deep(.van-checkbox__icon) {
+                    padding-top: 2px;
+                }
+            }
+
+            .txt {
+                font-size: 10px;
+                font-family: PingFangSC-Regular, PingFang SC;
+                font-weight: 400;
+                color: #A8A8A8;
+                line-height: 15px;
+
+                .sp {
+                    color: #363636;
+                }
+            }
+        }
+    }
+}

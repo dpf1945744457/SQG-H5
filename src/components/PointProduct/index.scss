@@ -1,0 +1,86 @@
+.guess {
+  text-align: center;
+  margin: 5px 0 10px;
+  font-size: 16px;
+}
+.home_product {
+  // column-count: 2; //想要排成的列数
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  // column-gap: 10px;
+
+  // columns: 2;
+  // column-gap: 10px;
+
+  > .leftList,
+  > .rightList {
+    /*  flex: 1; */
+    width: 48.5%;
+    // -webkit-column-break-inside: avoid;
+    > div {
+      background-color: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-sizing: content-box;
+      width: 100%;
+      margin-bottom: 10px;
+      > .img {
+        display: block;
+        width: 100%;
+        background-color: unset;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .info {
+        padding: 7px;
+        padding-bottom: 11px;
+
+        .title {
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          -webkit-line-clamp: 1;
+          overflow: hidden;
+          font-size: 14px;
+          color: #333333;
+          // margin-bottom: 5px;
+          line-height: 20px;
+        }
+        .tag {
+          font-size: 0;
+          margin-bottom: 6px;
+          height: 16px;
+          line-height: 16px;
+          display: flex;
+        }
+        .price {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          .vip {
+            > div {
+              font-weight: 500;
+              font-size: 16px;
+              color: #fa2431;
+              line-height: 19px;
+              > span {
+                font-size: 14px;
+                font-weight: 300;
+              }
+            }
+          }
+          .price {
+            color: #999999;
+            font-size: 12px;
+          }
+          .origin {
+            color: #999999;
+            font-size: 12px;
+            // 中间划线
+            text-decoration: line-through;
+          }
+        }
+      }
+    }
+  }
+}

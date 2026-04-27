@@ -1,0 +1,183 @@
+.recycle_page {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    background: #F7F7F7 url('../../assets/images/recycle_bg.png') no-repeat top center;
+    background-size: 100% auto;
+    overflow-y: auto;
+}
+
+.top_banner {
+    padding: 24px 34px;
+
+    .h2 {
+        font-size: 26px;
+        font-family: Segoe UI-Bold, Segoe UI;
+        font-weight: bold;
+        color: #FFFFFF;
+        line-height: 26px;
+        text-shadow: 0px 2px 4px #C43313;
+    }
+
+    .h3 {
+        font-size: 15px;
+        font-family: Microsoft YaHei-Light, Microsoft YaHei;
+        font-weight: 300;
+        color: #FFFFFF;
+        line-height: 15px;
+        margin-top: 17px;
+    }
+}
+
+.list_box {
+    .cell_box {
+        height: 130px;
+        background: #FFFFFF;
+        border-radius: 8px;
+        margin: 0 15px 10px 15px;
+        padding: 0px 21px;
+        box-sizing: border-box;
+
+        .cell_head {
+            position: relative;
+            font-size: 16px;
+            font-family: PingFangSC-Medium-, PingFangSC-Medium;
+            font-weight: normal;
+            color: #464C64;
+            line-height: 21px;
+            padding: 13px 0;
+        }
+
+        .cell_head:after {
+            position: absolute;
+            display: block;
+            content: "";
+            height: 1px;
+            border-top: 1px dashed #ccc;
+            left: 0;
+            right: 0;
+            bottom: 0;
+        }
+
+        .cell_content {
+            padding: 7px 0;
+            display: flex;
+
+            .avatar {
+                flex-shrink: 0;
+                width: 70px;
+                height: 70px;
+                background: #D8D8D8;
+                border-radius: 10px;
+
+                .logo {
+                    width: 100%;
+                    height: 100%;
+                    border-radius: 10px;
+                }
+            }
+
+            .info {
+                flex: 1;
+                padding-left: 15px;
+
+                span {
+                    font-size: 12px;
+                    font-family: PingFangSC-Regular-, PingFangSC-Regular;
+                    font-weight: normal;
+                    color: #868686;
+                    line-height: 16px;
+                }
+            }
+
+            .btn_box {
+                flex-shrink: 0;
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-end;
+
+                .btn {
+                    width: 78px;
+                    height: 32px;
+                    background: #FF772B;
+                    border-radius: 18px;
+                    border: 0;
+                    padding: 0;
+
+                    font-size: 13px;
+                    font-family: PingFangSC-Medium-, PingFangSC-Medium;
+                    font-weight: normal;
+                    color: #FFFFFF;
+                }
+            }
+        }
+    }
+}
+
+
+.risk_van_popup {
+    border-radius: 8px;
+}
+
+.risk_popup {
+    background: #FFFFFF;
+    padding: 0 19px 35px 19px;
+    width: 326px;
+    box-sizing: border-box;
+
+    .popup_title {
+        position: relative;
+        font-size: 22px;
+        font-family: PingFangSC-Medium-, PingFangSC-Medium;
+        font-weight: normal;
+        color: #363636;
+        line-height: 24px;
+        margin-top: 26px;
+        padding-bottom: 19px;
+    }
+
+    .popup_title:after {
+        display: block;
+        content: "";
+        height: 1px;
+        background: #DDDDDD;
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+    }
+
+    .popup_content {
+        padding: 33px 21px;
+
+        p {
+            font-size: 16px;
+            font-family: PingFangSC-Regular-, PingFangSC-Regular;
+            font-weight: normal;
+            color: #363636;
+            line-height: 20px;
+            margin-top: 20px;
+        }
+
+        p:first-child {
+            margin-top: 0;
+        }
+    }
+
+    .btn_box {
+        text-align: center;
+        .btn {
+            width: 252px;
+            height: 42px;
+            background: linear-gradient(172deg, #FFA407 0%, #FF8A03 60%, #FF7900 100%);
+            font-size: 16px;
+            font-family: PingFangSC-Medium-, PingFangSC-Medium;
+            font-weight: normal;
+            color: #FFFFFF;
+        }
+
+        .btn:disabled {
+            background: #DDDDDD;
+        }
+    }
+}

@@ -1,0 +1,467 @@
+.goods-row-style {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0 10px;
+  &-item {
+    width: 172px;
+    margin-bottom: 10px;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    .goods-img {
+      width: 172px;
+      height: 172px;
+      display: block;
+    }
+    .goods-info {
+      flex: 1;
+      padding: 7px 9px 9px 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      .goods-title {
+        font-size: 14px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        font-weight: 400;
+        color: #363636;
+        line-height: 20px;
+      }
+      .goods-spec {
+        margin-top: 6px;
+        font-size: 12px;
+        transform: scale(0.9);
+        transform-origin: left top;
+        color: #999999;
+        height: 13px;
+      }
+      .goods-buy {
+        margin-top: 6px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        .cart-img {
+          width: 23px;
+          height: 23px;
+        }
+      }
+    }
+  }
+}
+.goods-list-style {
+  &-item {
+    display: flex;
+    padding: 10px;
+    background: #ffffff;
+    margin-bottom: 10px;
+    .goods-img {
+      width: 105px;
+      height: 105px;
+    }
+    .goods-info {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-left: 8px;
+      flex: 1;
+      .goods-info-top {
+        .goods-title {
+          font-size: 14px;
+          font-family: PingFangSC-Regular, PingFang SC;
+          font-weight: 400;
+          color: #363636;
+          line-height: 20px;
+        }
+        .goods-spec {
+          margin-top: 1px;
+          font-size: 12px;
+          transform: scale(0.9);
+          transform-origin: left top;
+          color: #999999;
+          line-height: 16px;
+        }
+        .goods-label {
+          display: flex;
+          .scale {
+            border-radius: 2px;
+            border: 1px solid #e9362e;
+            font-size: 12px;
+            transform: scale(0.8);
+            transform-origin: left top;
+            padding: 1px 3px;
+            color: #e9362e;
+            margin-top: 4px;
+          }
+        }
+      }
+      .goods-info-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        margin-top: 6px;
+        .cart-img {
+          width: 23px;
+          height: 23px;
+        }
+      }
+    }
+  }
+}
+.goods-list-style-item.round {
+  border-radius: 8px;
+}
+.goods-info {
+  .goods-price {
+    .goods-sales-price {
+      margin-top: 6px;
+      font-family: SFPro-Medium, SFPro;
+      font-weight: 500;
+      color: #999999;
+      font-size: 12px;
+      .big-number {
+        font-size: 14px;
+      }
+    }
+    .goods-market-price {
+      font-size: 12px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      font-weight: 400;
+      color: #999999;
+      line-height: 17px;
+      text-decoration: line-through;
+    }
+    .goods-member-price {
+      font-size: 12px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      font-weight: 400;
+      height: 15px;
+      color: #ffffff;
+      background: #ff772b;
+      border-radius: 2px;
+      padding-right: 5px;
+      display: flex;
+      align-items: center;
+      img {
+        width: 26px;
+        height: 15px;
+      }
+    }
+  }
+}
+// 收银台
+.pay-product-header {
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 15px;
+  padding-right: 10px;
+  .pay-info {
+    display: flex;
+    align-items: center;
+    img {
+      width: 24px;
+      height: 24px;
+    }
+    .name {
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      font-weight: 400;
+      color: #222222;
+      margin-left: 10px;
+    }
+    .info {
+      font-size: 12px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      color: #a8a8a8;
+      margin-left: 10px;
+    }
+  }
+}
+.goods-tags {
+  display: flex;
+  margin-top: 6px;
+  overflow-x: auto;
+  .tag-item {
+    word-break: keep-all;
+    border-radius: 2px;
+    border: 1px solid #e9362e;
+    margin-right: 4px;
+    .text {
+      font-size: 12px;
+      transform: scale(0.8);
+      transform-origin: center center;
+      color: #e9362e;
+    }
+  }
+}
+// 银行卡
+.bank.gongshang {
+  background: url('@/assets/images/bankcard/gongshang.png');
+  background-size: 100% 100%;
+}
+.bank.beijing {
+  background: url('@/assets/images/bankcard/beijing.png');
+  background-size: 100% 100%;
+}
+.bank.gongshang {
+  background: url('@/assets/images/bankcard/gongshang.png');
+  background-size: 100% 100%;
+}
+.bank.guangda {
+  background: url('@/assets/images/bankcard/guangda.png');
+  background-size: 100% 100%;
+}
+.bank.guangfa {
+  background: url('@/assets/images/bankcard/guangfa.png');
+  background-size: 100% 100%;
+}
+.bank.huaxia {
+  background: url('@/assets/images/bankcard/huaxia.png');
+  background-size: 100% 100%;
+}
+.bank.jianshe {
+  background: url('@/assets/images/bankcard/jianshe.png');
+  background-size: 100% 100%;
+}
+.bank.jiaotong {
+  background: url('@/assets/images/bankcard/jiaotong.png');
+  background-size: 100% 100%;
+}
+.bank.minsheng {
+  background: url('@/assets/images/bankcard/minsheng.png');
+  background-size: 100% 100%;
+}
+.bank.nongye {
+  background: url('@/assets/images/bankcard/nongye.png');
+  background-size: 100% 100%;
+}
+.bank.pufa {
+  background: url('@/assets/images/bankcard/pufa.png');
+  background-size: 100% 100%;
+}
+.bank.shanghai {
+  background: url('@/assets/images/bankcard/shanghai.png');
+  background-size: 100% 100%;
+}
+.bank.pingan {
+  background: url('@/assets/images/bankcard/pingan.png');
+  background-size: 100% 100%;
+}
+.bank.xingye {
+  background: url('@/assets/images/bankcard/xingye.png');
+  background-size: 100% 100%;
+}
+.bank.youchu {
+  background: url('@/assets/images/bankcard/youchu.png');
+  background-size: 100% 100%;
+}
+.bank.zhaoshang {
+  background: url('@/assets/images/bankcard/zhaoshang.png');
+  background-size: 100% 100%;
+}
+.bank.zhongguo {
+  background: url('@/assets/images/bankcard/zhongguo.png');
+  background-size: 100% 100%;
+}
+.bank.zhongxin {
+  background: url('@/assets/images/bankcard/zhongxin.png');
+  background-size: 100% 100%;
+}
+.bank.other {
+  background: url('@/assets/images/bankcard/other.png');
+  background-size: 100% 100%;
+}
+
+// 银行卡logo
+.bank-logo.gongshang {
+  background: url('@/assets/images/bankcard/logo/gongshang.png');
+  background-size: 100% 100%;
+}
+.bank-logo.beijing {
+  background: url('@/assets/images/bankcard/logo/beijing.png');
+  background-size: 100% 100%;
+}
+.bank-logo.gongshang {
+  background: url('@/assets/images/bankcard/logo/gongshang.png');
+  background-size: 100% 100%;
+}
+.bank-logo.guangda {
+  background: url('@/assets/images/bankcard/logo/guangda.png');
+  background-size: 100% 100%;
+}
+.bank-logo.guangfa {
+  background: url('@/assets/images/bankcard/logo/guangfa.png');
+  background-size: 100% 100%;
+}
+.bank-logo.huaxia {
+  background: url('@/assets/images/bankcard/logo/huaxia.png');
+  background-size: 100% 100%;
+}
+.bank-logo.jianshe {
+  background: url('@/assets/images/bankcard/logo/jianshe.png');
+  background-size: 100% 100%;
+}
+.bank-logo.jiaotong {
+  background: url('@/assets/images/bankcard/logo/jiaotong.png');
+  background-size: 100% 100%;
+}
+.bank-logo.minsheng {
+  background: url('@/assets/images/bankcard/logo/minsheng.png');
+  background-size: 100% 100%;
+}
+.bank-logo.nongye {
+  background: url('@/assets/images/bankcard/logo/nongye.png');
+  background-size: 100% 100%;
+}
+.bank-logo.pufa {
+  background: url('@/assets/images/bankcard/logo/pufa.png');
+  background-size: 100% 100%;
+}
+.bank-logo.shanghai {
+  background: url('@/assets/images/bankcard/logo/shanghai.png');
+  background-size: 100% 100%;
+}
+.bank-logo.pingan {
+  background: url('@/assets/images/bankcard/logo/pingan.png');
+  background-size: 100% 100%;
+}
+.bank-logo.xingye {
+  background: url('@/assets/images/bankcard/logo/xingye.png');
+  background-size: 100% 100%;
+}
+.bank-logo.youchu {
+  background: url('@/assets/images/bankcard/logo/youchu.png');
+  background-size: 100% 100%;
+}
+.bank-logo.zhaoshang {
+  background: url('@/assets/images/bankcard/logo/zhaoshang.png');
+  background-size: 100% 100%;
+}
+.bank-logo.zhongguo {
+  background: url('@/assets/images/bankcard/logo/zhongguo.png');
+  background-size: 100% 100%;
+}
+.bank-logo.zhongxin {
+  background: url('@/assets/images/bankcard/logo/zhongxin.png');
+  background-size: 100% 100%;
+}
+.bank-logo.other {
+  background: url('@/assets/images/bankcard/logo/other.png');
+  background-size: 100% 100%;
+}
+
+.member-popup {
+  background: inherit !important;
+  &-context {
+    position: relative;
+    width: 291px;
+    height: 350px;
+    img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 99;
+    }
+    .btn-wrapper {
+      position: absolute;
+      top: 244px;
+      z-index: 100;
+      width: calc(100% - 48px);
+      margin: 0 24px;
+      .open-btn {
+        height: 49px;
+        background: #fa1414;
+        box-shadow: 0px 3px 5px 0px rgba(250, 20, 20, 0.35);
+        border-radius: 24px;
+        line-height: 49px;
+        text-align: center;
+        font-size: 16px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        font-weight: 400;
+        color: #ffffff;
+      }
+      .close-btn {
+        font-size: 13px;
+        font-family: PingFangSC-Regular, PingFang SC;
+        font-weight: 400;
+        color: #717171;
+        line-height: 18px;
+        text-align: center;
+        margin-top: 13px;
+      }
+    }
+  }
+}
+// 短信
+.sms-popup {
+  width: 300px;
+  .van-cell {
+    padding: 8px 20px !important;
+  }
+  .phone-text {
+    font-size: 18px;
+    font-family: PingFangSC-Medium, PingFang SC;
+    font-weight: 500;
+    color: #363636;
+    line-height: 25px;
+    text-align: center;
+    margin-top: 22px;
+  }
+  .tips {
+    font-size: 14px;
+    font-family: PingFang-SC-Medium, PingFang-SC;
+    font-weight: 500;
+    color: #747474;
+    line-height: 20px;
+    margin: 11px 20px 0 20px;
+    text-align: center;
+  }
+  .tipsMul {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    margin: 10px 20px 0 10px;
+    .desc {
+      flex: 1;
+    }
+  }
+  .phone-hide {
+    margin-top: 3px;
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 500;
+    color: #747474;
+    line-height: 30px;
+    text-align: center;
+  }
+  .sms-btn {
+    background: #ffffff;
+    border: 1px solid #ffffff;
+  }
+  .btn-wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 20px 28px 20px;
+    .btn {
+      text-align: center;
+      width: 120px;
+      height: 40px;
+      line-height: 40px;
+      border-radius: 21px;
+      font-size: 14px;
+      font-family: PingFangSC-Medium, PingFang SC;
+      font-weight: 500;
+      color: #a8a8a8;
+      border: 1px solid #cccccc;
+    }
+    .btn.confirm-btn {
+      color: #ffffff;
+    }
+  }
+}

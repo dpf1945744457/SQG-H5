@@ -1,0 +1,189 @@
+// src/styles/tailwind-override.scss
+// 覆盖 Tailwind 样式的 mixin
+@mixin override-tailwind-classes {
+  // === Flexbox 布局类 ===
+  // 只在 .no-tailwind 容器内生效
+  .flex {
+    display: flex !important;
+  }
+  .flex-direction {
+    flex-direction: column !important;
+  }
+  .flex-wrap {
+    flex-wrap: wrap !important;
+  }
+  .flex-shrink {
+    flex-shrink: 0 !important;
+  }
+  .align-start {
+    align-items: flex-start !important;
+  }
+  .align-end {
+    align-items: flex-end !important;
+  }
+  .align-center {
+    align-items: center !important;
+  }
+  .align-stretch {
+    align-items: stretch !important;
+  }
+  .justify-start {
+    justify-content: flex-start !important;
+  }
+  .justify-end {
+    justify-content: flex-end !important;
+  }
+  .justify-center {
+    justify-content: center !important;
+  }
+  .justify-between {
+    justify-content: space-between !important;
+  }
+  .justify-around {
+    justify-content: space-around !important;
+  }
+  
+  // === Padding 类 ===
+  .pt-14 {
+    padding-top: 14px !important;
+  }
+  .pt-10 {
+    padding-top: 10px !important;
+  }
+  .pl-14 {
+    padding-left: 14px !important;
+  }
+  .pl-16 {
+    padding-left: 16px !important;
+  }
+  .pl-12 {
+    padding-left: 12px !important;
+  }
+  .pr-12 {
+    padding-right: 12px !important;
+  }
+  .pr-14 {
+    padding-right: 14px !important;
+  }
+  .pr-51 {
+    padding-right: 51px !important;
+  }
+  
+  // === Margin 类 ===
+  .ml-16 {
+    margin-left: 16px !important;
+  }
+  .ml-14 {
+    margin-left: 14px !important;
+  }
+  .ml-12 {
+    margin-left: 12px !important;
+  }
+  .ml-10 {
+    margin-left: 10px !important;
+  }
+  .ml-6 {
+    margin-left: 6px !important;
+  }
+  .ml-4 {
+    margin-left: 4px !important;
+  }
+  .mr-14 {
+    margin-right: 14px !important;
+  }
+  .mr-22 {
+    margin-right: 22px !important;
+  }
+  .mr-10 {
+    margin-right: 10px !important;
+  }
+  .mt-10 {
+    margin-top: 10px !important;
+  }
+  .mt-14 {
+    margin-top: 14px !important;
+  }
+  .mt-30 {
+    margin-top: 30px !important;
+  }
+  .mt-26 {
+    margin-top: 26px !important;
+  }
+  .mt-12 {
+    margin-top: 12px !important;
+  }
+  .mt-9 {
+    margin-top: 9px !important;
+  }
+  .mt-4 {
+    margin-top: 4px !important;
+  }
+  .mb-10 {
+    margin-bottom: 10px !important;
+  }
+  .mb-8 {
+    margin-bottom: 8px !important;
+  }
+  .mb-6 {
+    margin-bottom: 6px !important;
+  }
+  .mb-9 {
+    margin-bottom: 9px !important;
+  }
+  .mb-16 {
+    margin-bottom: 16px !important;
+  }
+  
+  // === 字体大小类 ===
+  .font-size-10 {
+    font-size: 10px !important;
+  }
+  .font-size-12 {
+    font-size: 12px !important;
+  }
+  .font-size-14 {
+    font-size: 14px !important;
+  }
+  .font-size-26 {
+    font-size: 26px !important;
+  }
+  .font-size-36 {
+    font-size: 36px !important;
+  }
+  .font-size-40 {
+    font-size: 40px !important;
+  }
+  
+  // === 行高类 ===
+  .line-height-10 {
+    line-height: 10px !important;
+  }
+  .line-height-18 {
+    line-height: 18px !important;
+  }
+  .line-height-22 {
+    line-height: 22px !important;
+  }
+  
+  // === 字体粗细类 ===
+  .text-bold {
+    font-weight: bold !important;
+  }
+  .font-400 {
+    font-weight: 400 !important;
+  }
+  .font-500 {
+    font-weight: 500 !important;
+  }
+  
+  // === 文本对齐类 ===
+  .text-center {
+    text-align: center !important;
+  }
+  .text-left {
+    text-align: left !important;
+  }
+  .text-right {
+    text-align: right !important;
+  }
+}

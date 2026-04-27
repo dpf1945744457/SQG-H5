@@ -1,0 +1,64 @@
+// 定义 mixin，用于生成 margin 和 padding 的样式
+@mixin spacing($property, $direction, $value) {
+    // 判断方向生成对应的属性
+    @if $direction == 't' {
+      #{$property}-top: $value;
+    } @else if $direction == 'r' {
+      #{$property}-right: $value;
+    } @else if $direction == 'b' {
+      #{$property}-bottom: $value;
+    } @else if $direction == 'l' {
+      #{$property}-left: $value;
+    }
+  }
+  
+  // 生成 margin 和 padding 的类名
+  @for $i from 1 through 1000 {
+    // margin 类名
+    .mt-#{$i} {
+      @include spacing(margin, t, #{$i}px);
+    }
+    .mr-#{$i} {
+      @include spacing(margin, r, #{$i}px);
+    }
+    .mb-#{$i} {
+      @include spacing(margin, b, #{$i}px);
+    }
+    .ml-#{$i} {
+      @include spacing(margin, l, #{$i}px);
+    }
+  
+    // padding 类名
+    .pt-#{$i} {
+      @include spacing(padding, t, #{$i}px);
+    }
+    .pr-#{$i} {
+      @include spacing(padding, r, #{$i}px);
+    }
+    .pb-#{$i} {
+      @include spacing(padding, b, #{$i}px);
+    }
+    .pl-#{$i} {
+      @include spacing(padding, l, #{$i}px);
+    }
+  
+    // 去除负值的情况
+    .m-#{$i} {
+      margin: #{$i}px;
+    }
+    .p-#{$i} {
+      padding: #{$i}px;
+    } 
+  }
+  @for $i from 1 through 40 {
+    // margin 类名
+    .font-size-#{$i} {
+      font-size:#{$i}px
+    }
+  }
+  @for $i from 1 through 40 {
+    // margin 类名
+    .line-height-#{$i} {
+      line-height:#{$i}px
+    }
+  }

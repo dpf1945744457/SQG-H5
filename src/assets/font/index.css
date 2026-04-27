@@ -1,0 +1,13 @@
+@font-face {
+  font-family: 'Roboto-Medium';
+  src: url('./Roboto-Medium.ttf');
+}
+@font-face {
+  font-family: 'DINAlternate';
+  src: url('./DIN-RegularAlternate.otf');
+}
+@font-face {
+  font-family: 'BiaoTiHei-Regular';
+  src: url('./YouSheBiaoTiHei-Regular.ttf');
+  font-display: swap;
+}

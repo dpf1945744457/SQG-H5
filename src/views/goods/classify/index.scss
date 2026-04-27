@@ -1,0 +1,422 @@
+.classify_page {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  .top_search {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    padding: 7px 8px 7px 18px;
+    border-radius: 16px;
+    border: 1px solid #0056d6;
+    margin: 0px 14px;
+    margin-top: -8px;
+    background-color: #fff;
+    .a_input {
+      display: flex;
+      align-items: center;
+      img {
+        width: 18px;
+        height: 18px;
+        margin-right: 8px;
+      }
+      .placeholder {
+        font-weight: 500;
+        font-size: 12px;
+        color: #999999;
+        line-height: 16px;
+      }
+    }
+  }
+
+  /* 分类导航样式 */
+
+  .category-nav {
+    padding-right: 40px;
+    position: relative;
+    .category-tags-container {
+      height: 72px;
+      overflow-x: auto;
+      white-space: nowrap;
+      padding: 0 14px 10px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 130px;
+      left: 0;
+      right: 0;
+      height: 100vh;
+      background-color: rgba(0, 0, 0, 0.5);
+      z-index: 7;
+    }
+    .category-tags-container-more {
+      width: 100%;
+      padding-bottom: 10px;
+      position: absolute;
+      top: 0;
+      right: 0;
+      height: auto;
+      background: #fff;
+      border-radius: 0 0 12px 12px;
+      overflow: hidden;
+      transform: translateX(100%);
+      transition: transform 0.3s ease;
+      z-index: 8;
+    }
+
+    .category-tags-container-more.show {
+      transform: translateX(0);
+    }
+    .category-tags-more-title {
+      height: 20px;
+      font-family: PingFang SC, PingFang SC;
+      font-weight: 500;
+      font-size: 14px;
+      color: #333333;
+      margin: 16px 0 0 14px;
+    }
+    .category-tags-more-content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 21px;
+      padding: 14px 21px 10px;
+      max-width: 100%;
+    }
+
+    .category-tags {
+      display: flex;
+      gap: 8px;
+      min-width: 100%;
+
+      .category-item {
+        width: 60px;
+        padding-top: 2px;
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+
+        .category-icon {
+          width: 46px;
+          height: 46px;
+          margin-bottom: 6px;
+          border-radius: 50%;
+
+          &.active {
+            margin-bottom: 4px;
+            box-shadow: 0 0 0 1.5px #0056d6;
+          }
+        }
+
+        .category-name {
+          width: 48px;
+          height: 20px;
+          font-family: PingFang SC, PingFang SC;
+          font-weight: 400;
+          font-size: 12px;
+          text-align: center;
+          line-height: 20px;
+          color: #666666;
+          border-radius: 31px;
+          padding: 0 6px;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+
+          &.active {
+            color: #fff;
+            font-weight: 500;
+            background: #0056d6;
+          }
+        }
+      }
+    }
+
+    .category-more {
+      width: 30px;
+      height: 70px;
+      background: #fff;
+      font-family: PingFang SC, PingFang SC;
+      font-weight: 500;
+      font-size: 12px;
+      color: #333333;
+      display: flex;
+      align-items: center;
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 9;
+      writing-mode: vertical-rl;
+      padding-top: 10px;
+
+      > img {
+        width: 12px;
+        height: 12px;
+        margin-top: 6px;
+      }
+    }
+    .fold-up {
+      transform: translateY(0);
+      background: transparent;
+    }
+  }
+  // .category-nav {
+  //   padding: 10px 15px;
+  //   background-color: #ffffff;
+  //   border-bottom: 1px solid #e5e5e5;
+  // }
+
+  // .toggle-btn {
+  //   display: flex;
+  //   justify-content: space-between;
+  //   align-items: center;
+  //   padding: 8px 0;
+  //   cursor: pointer;
+  //   border-bottom: 1px solid #e5e5e5;
+  // }
+
+  // .toggle-text {
+  //   font-size: 14px;
+  //   color: #333;
+  //   font-weight: 500;
+  // }
+
+  // .arrow-icon {
+  //   font-size: 12px;
+  //   color: #999;
+  //   transition: transform 0.3s ease;
+  // }
+
+  /* 分类标签容器 */
+  // .category-tags {
+  //   display: flex;
+  //   flex-wrap: wrap;
+  //   gap: 10px;
+  //   padding-top: 10px;
+  //   max-height: 200px; /* 设置最大高度，超出时可滚动 */
+  //   overflow-y: auto;
+  // }
+
+  /* 分类标签项 */
+  // .category-item {
+  //   display: flex;
+  //   flex-direction: column;
+  //   align-items: center;
+  //   padding: 8px 12px;
+  //   border-radius: 8px;
+  //   background-color: #f9f9f9;
+  //   border: 1px solid #e5e5e5;
+  //   cursor: pointer;
+  //   transition: all 0.3s ease;
+  // }
+
+  // .category-item.active {
+  //   background-color: #e6f7ff;
+  //   border-color: #2d5bf9;
+  //   color: #2d5bf9;
+  // }
+
+  // .category-item:hover {
+  //   background-color: #e6f7ff;
+  //   border-color: #2d5bf9;
+  // }
+
+  // .category-icon {
+  //   width: 32px;
+  //   height: 32px;
+  //   margin-bottom: 4px;
+  // }
+
+  // .category-name {
+  //   font-size: 12px;
+  //   color: #333;
+  //   text-align: center;
+  // }
+
+  .content_box {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+
+    .menu_box {
+      width: 90px;
+      box-sizing: border-box;
+      flex-shrink: 0;
+      overflow-y: auto;
+      background: #f4f6f8;
+      scroll-behavior: smooth;
+      .cell {
+        position: relative;
+        font-weight: 500;
+        font-size: 12px;
+        color: #666666;
+        text-align: center;
+        padding: 15px 0;
+      }
+
+      .cell_active {
+        background: #ffffff;
+        color: #0056d6;
+        font-weight: 500;
+        .cell_icon {
+          width: 4px;
+          height: 18px;
+          background: #0056d6;
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+        }
+      }
+    }
+
+    .product_box {
+      width: calc(100% - 90px);
+      overflow-y: auto;
+      background-color: #fff;
+      padding: 10px 14px 10px 10px;
+
+      .product_banner {
+        flex: 1;
+        height: auto;
+        position: sticky;
+        padding: 12px 12px 0;
+        top: 0;
+        background-color: #fff;
+        &_img {
+          width: 100%;
+          height: 100%;
+          display: block;
+        }
+      }
+      .recommend {
+        padding: 0 12px;
+      }
+      .recommend::before {
+        content: '';
+        display: inline-block;
+        width: 3px;
+        height: 13px;
+        margin-right: 4px;
+        background: #1197ff;
+      }
+      .product_content {
+        .wares-list {
+          display: flex;
+          align-items: center;
+          margin-bottom: 5px;
+          .img {
+            width: 90px;
+            height: 90px;
+            border-radius: 4px;
+            flex-shrink: 0;
+          }
+          .info {
+            width: 100%;
+            margin-left: 10px;
+            display: flex;
+            flex-direction: column;
+            .title {
+              height: 34px;
+              font-family: PingFang SC, PingFang SC;
+              font-weight: 400;
+              font-size: 12px;
+              color: #333333;
+              display: -webkit-box;
+              -webkit-box-orient: vertical;
+              -webkit-line-clamp: 2;
+              overflow: hidden;
+              text-overflow: ellipsis;
+              word-wrap: break-word;
+              word-break: break-all;
+              line-height: 17px;
+              margin-top: 4px;
+            }
+            .tag {
+              width: 60px;
+              height: 14px;
+              margin: 8px 0;
+            }
+            .price-plus {
+              display: flex;
+              justify-content: space-between;
+              padding-bottom: 4px;
+              position: relative;
+
+              &::after {
+                content: '';
+                position: absolute;
+                bottom: -3px;
+                left: 0;
+                right: 0;
+                height: 1px;
+                background-color: rgba(51, 51, 51, 0.1);
+                transform: scaleY(0.6);
+                transform-origin: bottom;
+              }
+              .price {
+                display: flex;
+                align-items: center;
+                .vip {
+                  height: 22px;
+                  font-family: PingFang SC, PingFang SC;
+                  font-weight: 600;
+                  font-size: 16px;
+                  color: #fa2430;
+                  line-height: 22px;
+                  > span {
+                    font-size: 10px;
+                  }
+                }
+                .origin {
+                  height: 14px;
+                  font-family: PingFang SC, PingFang SC;
+                  font-weight: 400;
+                  font-size: 10px;
+                  color: #999999;
+                  text-decoration-line: line-through;
+                  line-height: 18px;
+                  margin-left: 4px;
+                }
+              }
+              .plus {
+                width: 20px;
+                height: 20px;
+                margin-top: -8px;
+              }
+            }
+          }
+        }
+      }
+      // .product_item {
+      //   width: 78px;
+      //   height: 78px;
+      //   border: 1px solid #c6c6c6;
+      //   padding: 5px;
+      //   box-sizing: border-box;
+
+      //   .product_item_img {
+      //     width: 68px;
+      //     height: 68px;
+      //     img {
+      //       width: 100%;
+      //       height: 100%;
+      //     }
+      //   }
+      // }
+      // .product_item_title {
+      //   font-weight: 400;
+      //   font-size: 12px;
+      //   color: #777777;
+      //   line-height: 16px;
+      //   margin-top: 4px;
+      //   margin-bottom: 16px;
+      // }
+    }
+  }
+}

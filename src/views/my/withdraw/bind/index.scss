@@ -1,0 +1,47 @@
+:deep(.btn-disabled) {
+    background: #D0D0D0 !important;
+    border-color: #dcdcdc !important;
+    color: #fff !important;
+}
+
+
+:deep(.van-form) {
+    margin: 0 !important;
+    .van-cell-group{
+        margin: 0 !important;
+        padding: 10px !important;
+        &:not(:first-child) {
+            margin-top: 15px !important;
+        }
+        
+        .form-item {
+            margin-bottom: 10px;
+            .van-field {
+                margin-top: 5px;
+                background: #F8F8F8 ;
+                border-radius: 8px;
+                padding: 8px !important;
+                .van-field__control {
+                    font-size: 14px !important;
+                }
+                .van-field__button{
+                    .code {
+                        position: relative;
+                        padding-left: 10px; // 给竖线留空间
+
+                        &::before {
+                            content: '';
+                            position: absolute;
+                            left: 0;
+                            top: 55%;
+                            transform: translateY(-50%);
+                            width: 1.5px;
+                            height: 14px;      // 竖线高度
+                            background-color: #ddd; // 竖线颜色
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

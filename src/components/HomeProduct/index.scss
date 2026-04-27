@@ -1,0 +1,238 @@
+// .home_product {
+//     width: 100%;
+//     display: flex;
+//     flex-wrap: wrap;
+//     justify-content: space-between;
+// }
+
+// .goods_cell {
+//     width: 163px;
+//     height: 260px;
+//     background: #FFFFFF;
+//     // padding:20rpx 0;
+//     // padding-bottom: 10px;
+//     margin-bottom: 10px;
+//     box-sizing: border-box;
+//     overflow: hidden;
+//     box-shadow: 0px 2px 5px 1px rgba(0, 0, 0, 0.1);
+//     border-radius: 20px;
+
+//     .avatar {
+//         display: flex;
+//         width: 163px;
+//         height: 163px;
+//         overflow: hidden;
+//         align-items: center;
+//         justify-content: center;
+
+//         .img {
+//             width: 130px;
+//             height: 130px;
+//         }
+//     }
+
+//     .info_box {
+//         display: flex;
+//         flex-direction: column;
+//         flex: 1;
+//         justify-content: space-between;
+//         margin-top: 7px;
+//         padding: 0 9px;
+
+//         .goods_name {
+//             // height: 36px;
+//             font-size: 13px;
+//             font-weight: 400;
+//             color: #222222;
+//             line-height: 18px;
+//             // lines: 2;
+//         }
+
+//         .goods_desc {
+//             display: flex;
+//             align-items: center;
+//             height: 16px;
+//             font-size: 10px;
+//             font-weight: 400;
+//             color: #999999;
+//             line-height: 14px;
+//             margin: 5px 0;
+
+//             .flag {
+//                 flex-shrink: 0;
+//                 min-width: 48px;
+//                 height: 16px;
+//                 background: #FF772B;
+//                 border-radius: 8px;
+//                 text-align: center;
+//                 line-height: 16px;
+
+//                 font-size: 11px;
+//                 font-family: PingFangSC-Regular-, PingFangSC-Regular;
+//                 font-weight: normal;
+//                 color: #FFFFFF;
+//             }
+
+//             // lines: 1;
+//             .tag_list {
+//                 flex: 1;
+
+//                 .tag {
+//                     font-size: 10px;
+//                     font-family: PingFangSC-Regular-, PingFangSC-Regular;
+//                     font-weight: normal;
+//                     color: #999999;
+//                     line-height: 0px;
+//                 }
+//             }
+//         }
+
+//         .price_box {
+//             display: flex;
+//             flex-direction: row;
+//             align-items: flex-end;
+//             margin-top: 5px;
+//             height: 24px;
+
+//             .unit {
+//                 font-size: 12px;
+//                 font-weight: 500;
+//                 color: #E9362E;
+//             }
+
+//             .price {
+//                 font-size: 18px;
+//                 font-weight: 500;
+//                 color: #CD3330;
+//                 line-height: 18px;
+//             }
+
+//             .price_last {
+//                 font-size: 12px;
+//                 font-family: PingFang-SC-Bold-, PingFang-SC-Bold;
+//                 font-weight: normal;
+//                 color: #D33540;
+//             }
+
+//             .old {
+//                 font-size: 12px;
+//                 font-family: PingFangSC-Regular-, PingFangSC-Regular;
+//                 font-weight: normal;
+//                 color: #999999;
+//                 text-decoration: line-through;
+//                 margin-left: 10px;
+//             }
+//         }
+//     }
+// }
+.home_product {
+  // column-count: 2; //想要排成的列数
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  // column-gap: 10px;
+
+  // columns: 2;
+  // column-gap: 10px;
+
+  > .leftList,
+  > .rightList {
+    /*  flex: 1; */
+    width: 48.5%;
+    // -webkit-column-break-inside: avoid;
+    > div {
+      background-color: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-sizing: content-box;
+      width: 100%;
+      margin-bottom: 10px;
+      > .img {
+        display: block;
+        width: 100%;
+        background-color: unset;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .info {
+        padding: 7px;
+        padding-bottom: 11px;
+
+        .title {
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          -webkit-line-clamp: 1;
+          overflow: hidden;
+          font-size: 14px;
+          color: #333333;
+          // margin-bottom: 5px;
+          line-height: 20px;
+        }
+        .tag {
+          font-size: 0;
+          margin-bottom: 6px;
+          height: 16px;
+          line-height: 16px;
+          display: flex;
+          // span {
+          //   height: 16px;
+          //   line-height: 16px;
+          //   display: inline-block;
+          //   box-sizing: content-box;
+          //   border-radius: 4px;
+          //   border: 1px solid #d33540;
+          //   color: #d33540;
+          //   font-size: 10px;
+          //   padding: 0 5px;
+          //   vertical-align: middle;
+          //   margin-right: 5px;
+          // }
+          // .vip-tag {
+          //   display: flex;
+          //   align-items: center;
+          //   background: rgba(110, 146, 255, 0.24);
+          //   border-radius: 2px;
+          //   font-weight: 500;
+          //   font-size: 8px;
+          //   color: #4673fc;
+          //   padding: 0 4px;
+          //   width: fit-content;
+          //   /*  max-width: 48px; */
+          //   img {
+          //     width: 13px;
+          //     height: 13px;
+          //     margin-right: 2px;
+          //   }
+          // }
+        }
+        .price {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          .vip {
+            > div {
+              font-weight: 500;
+              font-size: 16px;
+              color: #fa2431;
+              line-height: 19px;
+              > span {
+                font-size: 14px;
+                font-weight: 300;
+              }
+            }
+          }
+          .price {
+            color: #999999;
+            font-size: 12px;
+          }
+          .origin {
+            color: #999999;
+            font-size: 12px;
+            // 中间划线
+            text-decoration: line-through;
+          }
+        }
+      }
+    }
+  }
+}

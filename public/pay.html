@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>支付页面</title>
+</head>
+<body>
+<script>
+// 解析 URL 参数
+function getUrlParameter(name) {
+  name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+  var regex = new RegExp('[\\?&]' + name + '=([^&#]*)');
+  var results = regex.exec(location.search);
+  return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+};
+
+// 获取名为 myForm 的参数值
+var myForm = getUrlParameter('myForm');
+// 在页面中插入传递过来的表单
+document.body.innerHTML = myForm;
+
+// // 提交表单
+document.forms[0].submit();
+</script>
+
+</body>
+</html>
